@@ -10,12 +10,12 @@
     "contacts_verification": "https://expertpeptide.com/contacts/"
   },
   "intended_use": "Strictly for in-vitro laboratory research and analytical reference use only (RUO). Not for human or veterinary use.",
-  "last_synced": "2026-12-08",
+  "last_synced": "2026-12-22",
   "summary": {
-    "total_independent_reports": 36,
-    "tested_compounds": 29,
+    "total_independent_reports": 45,
+    "tested_compounds": 36,
     "laboratories": {
-      "Freedom Diagnostics": 31,
+      "Freedom Diagnostics": 40,
       "Janoshik Analytical": 5
     }
   },
@@ -60,6 +60,19 @@
       "original_pdf_url": "https://expertpeptide.com/wp-content/uploads/2026/10/FREEDOM-AU100-20261027.pdf"
     },
     {
+      "product_name": "AOD9604",
+      "product_url": "https://expertpeptide.com/product/aod9604/",
+      "coa_report_url": "https://expertpeptide.com/quality-coa/report-5242/",
+      "testing_laboratory": "Freedom Diagnostics",
+      "batch_lot_id": "20261205AD5",
+      "lab_report_id": "2612161060",
+      "report_date": "2026-12-18",
+      "reported_purity": "99.11%",
+      "reported_quantity_assay": "6.45 mg",
+      "analytical_notes": "Identity (LC-MS): AOD-9604",
+      "original_pdf_url": "https://expertpeptide.com/wp-content/uploads/2026/12/Freedom-20261205AD5.pdf"
+    },
+    {
       "product_name": "ARA-290 (Cibinetide)",
       "product_url": "https://expertpeptide.com/product/ara290/",
       "coa_report_url": "https://expertpeptide.com/quality-coa/report-4557/",
@@ -99,6 +112,32 @@
       "original_pdf_url": "https://expertpeptide.com/wp-content/uploads/2026/08/Freedom-BB10-0805.pdf"
     },
     {
+      "product_name": "Cagrilintide",
+      "product_url": "https://expertpeptide.com/product/cagrilintide/",
+      "coa_report_url": "https://expertpeptide.com/quality-coa/report-5246/",
+      "testing_laboratory": "Freedom Diagnostics",
+      "batch_lot_id": "20261205CGL10",
+      "lab_report_id": "2612161055",
+      "report_date": "2026-12-18",
+      "reported_purity": "99.70%",
+      "reported_quantity_assay": "11.08 mg",
+      "analytical_notes": "Identity (LC-MS): Cagrilintide",
+      "original_pdf_url": "https://expertpeptide.com/wp-content/uploads/2026/12/Freedom-20261205CGL10.pdf"
+    },
+    {
+      "product_name": "Cartalax",
+      "product_url": "https://expertpeptide.com/product/cartalax/",
+      "coa_report_url": "https://expertpeptide.com/quality-coa/report-5244/",
+      "testing_laboratory": "Freedom Diagnostics",
+      "batch_lot_id": "20261205CART20",
+      "lab_report_id": "2612161059",
+      "report_date": "2026-12-18",
+      "reported_purity": "99.91%",
+      "reported_quantity_assay": "22.16 mg",
+      "analytical_notes": "Identity (LC-MS): Cartalax",
+      "original_pdf_url": "https://expertpeptide.com/wp-content/uploads/2026/12/Freedom-20261205CART20.pdf"
+    },
+    {
       "product_name": "CJC-1295 No DAC",
       "product_url": "https://expertpeptide.com/product/cjc-1295-no-dac/",
       "coa_report_url": "https://expertpeptide.com/quality-coa/cjc-1295-no-dac-coa/?report=Freedom-CND5-001",
@@ -123,6 +162,32 @@
       "reported_quantity_assay": "Ipamorelin – 6.28 mg; CJC-1295 – 5.45 mg",
       "analytical_notes": "LC-MS identity: Ipamorelin/CJC-1295; sterility not reported",
       "original_pdf_url": "https://expertpeptide.com/wp-content/uploads/2026/07/Freedom-CP10-001.pdf"
+    },
+    {
+      "product_name": "Deadpool 50mg Blend",
+      "product_url": "https://expertpeptide.com/quality-coa/deadpool-50mg-blend-reports-9c5f76e9/",
+      "coa_report_url": "https://expertpeptide.com/quality-coa/report-5254/",
+      "testing_laboratory": "Freedom Diagnostics",
+      "batch_lot_id": "20261205deadpool 50",
+      "lab_report_id": "2612161057",
+      "report_date": "2026-12-18",
+      "reported_purity": "99.66%",
+      "reported_quantity_assay": "Cartalax – 18.61 mg KPV – 9.75 mg BPC-157 – 10.28 mg Thymosin Beta-4 – 9.95 mg",
+      "analytical_notes": "Identity (LC-MS): KPV/Thymosin Beta-4/BPC-157/Cartalax",
+      "original_pdf_url": "https://expertpeptide.com/wp-content/uploads/2026/12/Freedom-20261205deadpool-50.pdf"
+    },
+    {
+      "product_name": "Eloralintide",
+      "product_url": "https://expertpeptide.com/product/eloralintide/",
+      "coa_report_url": "https://expertpeptide.com/quality-coa/report-5248/",
+      "testing_laboratory": "Freedom Diagnostics",
+      "batch_lot_id": "20261205ELO10",
+      "lab_report_id": "2612161054",
+      "report_date": "2026-12-18",
+      "reported_purity": "99.63%",
+      "reported_quantity_assay": "11.65 mg",
+      "analytical_notes": "Identity (LC-MS): Eloralintide",
+      "original_pdf_url": "https://expertpeptide.com/wp-content/uploads/2026/12/Freedom-20261205ELO10.pdf"
     },
     {
       "product_name": "Epithalon",
@@ -190,6 +255,19 @@
       "original_pdf_url": "https://expertpeptide.com/wp-content/uploads/2026/07/Janoshik-H12-001.pdf"
     },
     {
+      "product_name": "IGF-1 LR3",
+      "product_url": "https://expertpeptide.com/product/igf-1-lr3/",
+      "coa_report_url": "https://expertpeptide.com/quality-coa/report-5250/",
+      "testing_laboratory": "Freedom Diagnostics",
+      "batch_lot_id": "20261205IG1",
+      "lab_report_id": "2612161056",
+      "report_date": "2026-12-18",
+      "reported_purity": "99.02%",
+      "reported_quantity_assay": "0.09 mg",
+      "analytical_notes": "Identity (LC-MS): IGF-LR3",
+      "original_pdf_url": "https://expertpeptide.com/wp-content/uploads/2026/12/Freedom-20261205IG1.pdf"
+    },
+    {
       "product_name": "Ipamorelin",
       "product_url": "https://expertpeptide.com/product/ipamorelin/",
       "coa_report_url": "https://expertpeptide.com/quality-coa/report-4548/",
@@ -201,6 +279,19 @@
       "reported_quantity_assay": "12.08 mg",
       "analytical_notes": "LC-MS identity: Ipamorelin; sterility not reported",
       "original_pdf_url": "https://expertpeptide.com/wp-content/uploads/2026/10/FREEDOM-IP10-20261027.pdf"
+    },
+    {
+      "product_name": "Kisspeptin-10",
+      "product_url": "https://expertpeptide.com/product/kisspeptin-10/",
+      "coa_report_url": "https://expertpeptide.com/quality-coa/report-5252/",
+      "testing_laboratory": "Freedom Diagnostics",
+      "batch_lot_id": "20261205KS10",
+      "lab_report_id": "2612161053",
+      "report_date": "2026-12-18",
+      "reported_purity": "99.50%",
+      "reported_quantity_assay": "11.93 mg",
+      "analytical_notes": "Identity (LC-MS): Kisspeptin",
+      "original_pdf_url": "https://expertpeptide.com/wp-content/uploads/2026/12/Freedom-20261205KS10.pdf"
     },
     {
       "product_name": "KLOW Blend",
@@ -292,6 +383,32 @@
       "reported_quantity_assay": "11.94 mg",
       "analytical_notes": "LC-MS identity: PT-141; sterility not reported",
       "original_pdf_url": "https://expertpeptide.com/wp-content/uploads/2026/10/FREEDOM-PT10-20261027.pdf"
+    },
+    {
+      "product_name": "Retatrutide",
+      "product_url": "https://expertpeptide.com/product/retatrutide/",
+      "coa_report_url": "https://expertpeptide.com/quality-coa/report-5258/",
+      "testing_laboratory": "Freedom Diagnostics",
+      "batch_lot_id": "20261212RT30",
+      "lab_report_id": "2612153032",
+      "report_date": "2026-12-18",
+      "reported_purity": "99.90%",
+      "reported_quantity_assay": "30.99 mg",
+      "analytical_notes": "Identity (LC-MS): GLP RT",
+      "original_pdf_url": "https://expertpeptide.com/wp-content/uploads/2026/12/Freedom-20261212RT30.pdf"
+    },
+    {
+      "product_name": "Retatrutide",
+      "product_url": "https://expertpeptide.com/product/retatrutide/",
+      "coa_report_url": "https://expertpeptide.com/quality-coa/report-5256/",
+      "testing_laboratory": "Freedom Diagnostics",
+      "batch_lot_id": "2026120RT60",
+      "lab_report_id": "2612161052",
+      "report_date": "2026-12-18",
+      "reported_purity": "99.84%",
+      "reported_quantity_assay": "60.39 mg",
+      "analytical_notes": "Identity (LC-MS): GLP RT",
+      "original_pdf_url": "https://expertpeptide.com/wp-content/uploads/2026/12/Freedom-2026120RT60.pdf"
     },
     {
       "product_name": "Retatrutide",
