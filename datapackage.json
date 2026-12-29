@@ -1,6 +1,7 @@
 {
   "profile": "tabular-data-package",
   "name": "expert-peptide-third-party-coa-ledger",
+  "id": "https://doi.org/10.5281/zenodo.25747405",
   "title": "Expert Peptide — Independent Third-Party Analytical COA Ledger (RUO)",
   "description": "Batch-specific independent third-party RP-HPLC purity, LC-MS identity, net content assay, and endotoxin/microbial analytical records from Freedom Diagnostics and Janoshik Analytical for research-use-only (RUO) peptides manufactured by Expert Peptide (expertpeptide.com).",
   "homepage": "https://expertpeptide.com/third-party-coa/",

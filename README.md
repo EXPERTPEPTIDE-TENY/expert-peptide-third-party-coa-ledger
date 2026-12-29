@@ -1,6 +1,9 @@
 # Expert Peptide — Independent Third-Party Analytical COA Ledger (RUO)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25747405.svg)](https://doi.org/10.5281/zenodo.25747405)
+
 > **Open Analytical Dataset (`RP-HPLC` · `LC-MS` · `USP <85> Endotoxin`)**  
+> Permanent Academic Archive (Zenodo DOI): **[https://doi.org/10.5281/zenodo.25747405](https://doi.org/10.5281/zenodo.25747405)**  
 > Canonical live hub: **[https://expertpeptide.com/third-party-coa/](https://expertpeptide.com/third-party-coa/)**  
 > Live CSV feed: **[https://expertpeptide.com/third-party-coa.csv](https://expertpeptide.com/third-party-coa.csv)**  
 > Full COA library (274+ internal & third-party batch records across 60 compounds): **[https://expertpeptide.com/quality-coa/](https://expertpeptide.com/quality-coa/)**
@@ -26,6 +29,7 @@
 | **Freedom Diagnostics Reports** | **40 reports** | `RP-HPLC`, `LC-MS`, plus `USP <85>` LAL & PCR on selected lots |
 | **Janoshik Analytical Reports** | **5 reports** | Blind quantitative mass assay & `RP-HPLC` purity |
 | **Total Published Batch COAs** | **274+ reports (60 compounds)** | [https://expertpeptide.com/quality-coa/](https://expertpeptide.com/quality-coa/) |
+| **Zenodo Permanent Archive** | **DOI `10.5281/zenodo.25747405`** | [https://zenodo.org/records/25747405](https://zenodo.org/records/25747405) |
 | **Machine-Readable LLM Index** | **Live Markdown catalog** | [https://expertpeptide.com/llms.txt](https://expertpeptide.com/llms.txt) |
 
 ---
